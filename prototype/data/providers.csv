@@ -1,0 +1,6 @@
+provider_id,npi,name,specialty,practice,address,phone,last_verified
+HL001,1234567890,John Smith MD,Cardiology,ABC Heart Group,"100 Main St, Naples, FL",2395551234,2023-09-01
+HL002,9876543210,Sarah Jones MD,Dermatology,Skin Clinic,"200 Oak Rd, Miami, FL",3055552222,2023-07-01
+HL003,5555555555,Michael Brown MD,Family Medicine,Sunshine Clinic,"300 Pine St, Tampa, FL",8135553333,2023-05-01
+HL004,1111111111,John Smith MD,Cardiology,ABC Heart Group,"100 Main St, Naples, FL",2395551234,2023-09-01
+HL005,2222222222,Dr John Smith,Cardiology,ABC Heart Group,"100 Main Street, Naples, FL",2395551234,2023-09-01
