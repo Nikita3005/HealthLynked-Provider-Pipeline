@@ -43,6 +43,8 @@ The system continuously:
 
 ## Architecture
 
+<img width="391" height="731" alt="architecture" src="https://github.com/user-attachments/assets/f36ae695-0d4c-4388-9623-c3c3588761df" />
+
 HealthLynked Provider Database
 
 ↓
